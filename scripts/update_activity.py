@@ -147,33 +147,67 @@ def compute_streaks(days: list[dict]) -> tuple[int, int, str, str]:
     )
 
 
-def render_heatmap(weeks: list[dict], x0: int = 44, y0: int = 166) -> str:
-    """Render a sleek 52-week mini contribution heatmap."""
+def render_heatmap(weeks: list[dict], x0: int = 76, y0: int = 184) -> str:
+    """Render a crisp 52-week contribution heatmap with month & weekday labels."""
     recent_weeks = weeks[-52:] if len(weeks) > 52 else weeks
     cell = 11
-    gap = 4.6
+    gap = 4.0
+    step = cell + gap
+    # GitHub-style dark emerald contribution palette
     palette = {
-        0: "#111b2e",
-        1: "#0c4a6e",
-        2: "#0284c7",
-        3: "#38bdf8",
-        4: "#7dd3fc",
+        0: "#161b22",
+        1: "#0e4429",
+        2: "#006d32",
+        3: "#26a641",
+        4: "#39d353",
     }
 
-    rects: list[str] = []
+    elements: list[str] = []
+
+    # Weekday labels (Mon=1, Wed=3, Fri=5 in Sunday-indexed GitHub weeks)
+    for row_idx, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        ly = y0 + row_idx * step + 8.5
+        elements.append(
+            f'<text x="{x0 - 8}" y="{ly:.1f}" fill="#94a3b8" class="mono" '
+            f'font-size="9.5" text-anchor="end">{label}</text>'
+        )
+
+    # Month labels aligned to the first week containing each new month
+    last_month = ""
+    for wi, week in enumerate(recent_weeks):
+        days = week.get("contributionDays", [])
+        if not days:
+            continue
+        first_date = days[0].get("date", "")
+        if len(first_date) >= 7:
+            ym = first_date[:7]
+            if ym != last_month:
+                last_month = ym
+                # Skip very first partial month if it would collide with next month
+                if wi == 0 and len(recent_weeks) > 1:
+                    next_days = recent_weeks[1].get("contributionDays", [])
+                    if next_days and next_days[0].get("date", "")[:7] != ym:
+                        continue
+                month_name = dt.date.fromisoformat(first_date).strftime("%b")
+                mx = x0 + wi * step
+                elements.append(
+                    f'<text x="{mx:.1f}" y="{y0 - 7}" fill="#94a3b8" class="mono" '
+                    f'font-size="9.5">{month_name}</text>'
+                )
+
     for wi, week in enumerate(recent_weeks):
         for di, day in enumerate(week.get("contributionDays", [])):
             count = int(day.get("contributionCount", 0))
             level = 0 if count == 0 else 1 if count <= 2 else 2 if count <= 5 else 3 if count <= 9 else 4
             color = palette[level]
-            rx = x0 + wi * (cell + gap)
-            ry = y0 + di * (cell + gap)
+            rx = x0 + wi * step
+            ry = y0 + di * step
             title = html.escape(f"{day.get('date', '')}: {count} contributions")
-            rects.append(
+            elements.append(
                 f'<rect x="{rx:.1f}" y="{ry:.1f}" width="{cell}" height="{cell}" rx="2.5" '
-                f'fill="{color}"><title>{title}</title></rect>'
+                f'fill="{color}" stroke="#0d1117" stroke-width="0.4"><title>{title}</title></rect>'
             )
-    return "\n    ".join(rects)
+    return "\n    ".join(elements)
 
 
 def render_svg(
@@ -198,7 +232,7 @@ def render_svg(
     progress = min(current_streak / 30.0, 1.0) if current_streak > 0 else 0.03
     dash_offset = circumference * (1.0 - progress)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="100%" height="100%">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 328" width="100%" height="100%">
   <defs>
     <linearGradient id="actBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#080c14" />
@@ -239,10 +273,10 @@ def render_svg(
   </style>
 
   <!-- Card Frame -->
-  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actBg)" stroke="#1e293b" stroke-width="1.5" />
-  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actGlowCyan)" />
-  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actGlowPurple)" />
-  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actDots)" />
+  <rect x="2" y="2" width="896" height="324" rx="14" fill="url(#actBg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="324" rx="14" fill="url(#actGlowCyan)" />
+  <rect x="2" y="2" width="896" height="324" rx="14" fill="url(#actGlowPurple)" />
+  <rect x="2" y="2" width="896" height="324" rx="14" fill="url(#actDots)" />
   <path d="M 100 2 L 800 2" stroke="url(#topAccent)" stroke-width="2" stroke-linecap="round" />
 
   <!-- Header Row -->
@@ -304,17 +338,17 @@ def render_svg(
   </g>
 
   <!-- Legend -->
-  <g transform="translate(734, 293)">
+  <g transform="translate(756, 300)">
     <text x="-8" y="8" fill="#64748b" class="mono" font-size="9.5" text-anchor="end">Less</text>
-    <rect x="0" y="0" width="9" height="9" rx="2" fill="#111b2e" />
-    <rect x="13" y="0" width="9" height="9" rx="2" fill="#0c4a6e" />
-    <rect x="26" y="0" width="9" height="9" rx="2" fill="#0284c7" />
-    <rect x="39" y="0" width="9" height="9" rx="2" fill="#38bdf8" />
-    <rect x="52" y="0" width="9" height="9" rx="2" fill="#7dd3fc" />
+    <rect x="0" y="0" width="9" height="9" rx="2" fill="#161b22" />
+    <rect x="13" y="0" width="9" height="9" rx="2" fill="#0e4429" />
+    <rect x="26" y="0" width="9" height="9" rx="2" fill="#006d32" />
+    <rect x="39" y="0" width="9" height="9" rx="2" fill="#26a641" />
+    <rect x="52" y="0" width="9" height="9" rx="2" fill="#39d353" />
     <text x="69" y="8" fill="#64748b" class="mono" font-size="9.5">More</text>
   </g>
 
-  <text x="44" y="301" fill="#475569" class="mono" font-size="9.5">github.com/{html.escape(USERNAME)} · powered by GitHub Actions</text>
+  <text x="44" y="308" fill="#475569" class="mono" font-size="9.5">github.com/{html.escape(USERNAME)} · powered by GitHub Actions</text>
 </svg>
 """
 

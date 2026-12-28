@@ -5,27 +5,13 @@
 <br />
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/muhammad-hashim-611781263/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:muhammadhashimdev36@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://entry-wala-ai.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-EntryWalaAI-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="EntryWalaAI Live Demo" />
-  </a>
-  &nbsp;
-  <a href="https://tadbeer-ai-backend-haddx.vercel.app">
-    <img src="https://img.shields.io/badge/Live_API-TadbeerAI-0F172A?style=for-the-badge&logo=vercel&logoColor=34D399" alt="TadbeerAI Live Backend" />
-  </a>
+  <a href="https://www.linkedin.com/in/muhammad-hashim-611781263/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:muhammadhashimdev36@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://entry-wala-ai.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-EntryWalaAI-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="EntryWalaAI Live Demo" /></a>&nbsp;&nbsp;<a href="https://tadbeer-ai-backend-haddx.vercel.app"><img src="https://img.shields.io/badge/Live_API-TadbeerAI-0F172A?style=for-the-badge&logo=vercel&logoColor=34D399" alt="TadbeerAI Live Backend" /></a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/stats-card.svg" width="100%" alt="Engineering Focus and Background" />
+  <img src="./assets/stats-overview.svg" width="100%" alt="Engineering Focus and Background" />
 </div>
 
 <br />
@@ -165,17 +151,7 @@ I'm **Muhammad Hashim**, a **Mobile Application Engineer** and final-year **BE C
 <div align="center">
   <p>Hiring for <strong>Flutter / Mobile Engineering</strong> or <strong>Applied AI</strong> roles? I'd love to connect.</p>
 
-  <a href="https://www.linkedin.com/in/muhammad-hashim-611781263/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:muhammadhashimdev36@gmail.com">
-    <img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/hashim013">
-    <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/muhammad-hashim-611781263/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:muhammadhashimdev36@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/hashim013"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
 <br />

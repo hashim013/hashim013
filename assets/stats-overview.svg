@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14" />
+      <stop offset="50%" stop-color="#0c1427" />
+      <stop offset="100%" stop-color="#060911" />
+    </linearGradient>
+
+    <pattern id="cardDots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  </style>
+
+  <!-- Frame -->
+  <rect x="2" y="2" width="956" height="152" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="2" y="2" width="956" height="152" rx="12" fill="url(#cardDots)" />
+
+  <!-- Column 1: Core Discipline (0 - 240) -->
+  <g transform="translate(30, 38)">
+    <text x="0" y="0" fill="#38bdf8" class="mono" font-size="11" font-weight="700" letter-spacing="1">01 / MOBILE CORE</text>
+    <text x="0" y="32" fill="#f8fafc" class="sans" font-size="19" font-weight="700">Flutter &amp; Dart</text>
+    <text x="0" y="56" fill="#94a3b8" class="sans" font-size="12.5">Clean Arch · BLoC Pattern</text>
+    <text x="0" y="76" fill="#64748b" class="mono" font-size="11">Offline-first · Hive · Provider</text>
+  </g>
+
+  <line x1="240" y1="26" x2="240" y2="130" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Column 2: Systems & AI (240 - 480) -->
+  <g transform="translate(268, 38)">
+    <text x="0" y="0" fill="#818cf8" class="mono" font-size="11" font-weight="700" letter-spacing="1">02 / SYSTEMS &amp; AI</text>
+    <text x="0" y="32" fill="#f8fafc" class="sans" font-size="19" font-weight="700">Applied ML &amp; Agents</text>
+    <text x="0" y="56" fill="#94a3b8" class="sans" font-size="12.5">7-Agent AI · Scikit-Learn</text>
+    <text x="0" y="76" fill="#64748b" class="mono" font-size="11">Simulation · Pygame · Python</text>
+  </g>
+
+  <line x1="480" y1="26" x2="480" y2="130" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Column 3: Production Work (480 - 720) -->
+  <g transform="translate(508, 38)">
+    <text x="0" y="0" fill="#34d399" class="mono" font-size="11" font-weight="700" letter-spacing="1">03 / TRACK RECORD</text>
+    <text x="0" y="32" fill="#f8fafc" class="sans" font-size="19" font-weight="700">2x Engineering Intern</text>
+    <text x="0" y="56" fill="#94a3b8" class="sans" font-size="12.5">ITSOLERA · Dexter Digitech</text>
+    <text x="0" y="76" fill="#64748b" class="mono" font-size="11">DexCounsel · Budgetly · Focus</text>
+  </g>
+
+  <line x1="720" y1="26" x2="720" y2="130" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Column 4: Academics (720 - 960) -->
+  <g transform="translate(748, 38)">
+    <text x="0" y="0" fill="#f59e0b" class="mono" font-size="11" font-weight="700" letter-spacing="1">04 / DEGREE</text>
+    <text x="0" y="32" fill="#f8fafc" class="sans" font-size="19" font-weight="700">BE Systems Eng</text>
+    <text x="0" y="56" fill="#94a3b8" class="sans" font-size="12.5">Mehran Univ (MUET)</text>
+    <text x="0" y="76" fill="#64748b" class="mono" font-size="11">Class of 2026 · CGPA 3.15</text>
+  </g>
+</svg>
