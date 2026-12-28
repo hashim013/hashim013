@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="100%" height="100%">
+  <defs>
+    <linearGradient id="actBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14" />
+      <stop offset="50%" stop-color="#0b1324" />
+      <stop offset="100%" stop-color="#060911" />
+    </linearGradient>
+
+    <radialGradient id="actGlowCyan" cx="12%" cy="18%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="actGlowPurple" cx="88%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="actDots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actBg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actGlowCyan)" />
+  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actGlowPurple)" />
+  <rect x="2" y="2" width="896" height="314" rx="14" fill="url(#actDots)" />
+  <path d="M 100 2 L 800 2" stroke="url(#topAccent)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Header Row -->
+  <g transform="translate(44, 34)">
+    <circle cx="5" cy="-3" r="4" fill="#10b981" />
+    <text x="16" y="1" fill="#e2e8f0" class="sans" font-size="14" font-weight="700" letter-spacing="0.2">Live Engineering Activity &amp; Streak</text>
+    <text x="812" y="1" fill="#64748b" class="mono" font-size="11" text-anchor="end">AUTO-UPDATED · Dec 28, 2026 · 21:04 UTC</text>
+  </g>
+
+  <line x1="44" y1="48" x2="856" y2="48" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Metrics Row -->
+  <!-- Column 1: Total Contributions -->
+  <g transform="translate(44, 72)">
+    <text x="0" y="0" fill="#94a3b8" class="mono" font-size="10.5" font-weight="700" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
+    <text x="0" y="38" fill="#f8fafc" class="sans" font-size="34" font-weight="800">0</text>
+    <text x="0" y="60" fill="#64748b" class="mono" font-size="11">Last 12 months</text>
+  </g>
+
+  <line x1="255" y1="64" x2="255" y2="144" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Column 2: Current Streak with Ring -->
+  <g transform="translate(290, 62)">
+    <g transform="translate(42, 42)">
+      <circle cx="0" cy="0" r="34" fill="none" stroke="#1e293b" stroke-width="6" />
+      <circle cx="0" cy="0" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="6"
+              stroke-linecap="round"
+              stroke-dasharray="213.6"
+              stroke-dashoffset="207.2"
+              transform="rotate(-90)" />
+      <text x="0" y="7" fill="#38bdf8" class="sans" font-size="22" font-weight="800" text-anchor="middle">0</text>
+    </g>
+    <g transform="translate(96, 20)">
+      <text x="0" y="0" fill="#38bdf8" class="mono" font-size="10.5" font-weight="700" letter-spacing="1">CURRENT STREAK</text>
+      <text x="0" y="25" fill="#f8fafc" class="sans" font-size="19" font-weight="700">0 days</text>
+      <text x="0" y="45" fill="#64748b" class="mono" font-size="11">Syncs on first push</text>
+    </g>
+  </g>
+
+  <line x1="560" y1="64" x2="560" y2="144" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Column 3: Longest Streak & Repos -->
+  <g transform="translate(588, 72)">
+    <text x="0" y="0" fill="#818cf8" class="mono" font-size="10.5" font-weight="700" letter-spacing="1">LONGEST STREAK</text>
+    <text x="0" y="31" fill="#f8fafc" class="sans" font-size="26" font-weight="800">0 days</text>
+    <text x="0" y="48" fill="#64748b" class="mono" font-size="10.5">Syncs on first push</text>
+    <text x="0" y="68" fill="#94a3b8" class="mono" font-size="10.5">9 public repos · 0 stars</text>
+  </g>
+
+  <!-- Heatmap Label -->
+  <g transform="translate(44, 158)">
+    <text x="0" y="0" fill="#64748b" class="mono" font-size="10" letter-spacing="0.8">CONTRIBUTION HEATMAP (LAST 52 WEEKS)</text>
+    <text x="812" y="0" fill="#64748b" class="mono" font-size="10" text-anchor="end">Dart · Python · JavaScript</text>
+  </g>
+
+  <!-- Heatmap Cells -->
+  <g>
+    
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(734, 293)">
+    <text x="-8" y="8" fill="#64748b" class="mono" font-size="9.5" text-anchor="end">Less</text>
+    <rect x="0" y="0" width="9" height="9" rx="2" fill="#111b2e" />
+    <rect x="13" y="0" width="9" height="9" rx="2" fill="#0c4a6e" />
+    <rect x="26" y="0" width="9" height="9" rx="2" fill="#0284c7" />
+    <rect x="39" y="0" width="9" height="9" rx="2" fill="#38bdf8" />
+    <rect x="52" y="0" width="9" height="9" rx="2" fill="#7dd3fc" />
+    <text x="69" y="8" fill="#64748b" class="mono" font-size="9.5">More</text>
+  </g>
+
+  <text x="44" y="301" fill="#475569" class="mono" font-size="9.5">github.com/hashim013 · powered by GitHub Actions</text>
+</svg>

@@ -5,194 +5,181 @@
 <br />
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/muhammad-hashim-611781263/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:muhammadhashimdev36@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://entry-wala-ai.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Demo-EntryWalaAI-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="EntryWalaAI Live Demo" />
+  </a>
+  &nbsp;
+  <a href="https://tadbeer-ai-backend-haddx.vercel.app">
+    <img src="https://img.shields.io/badge/Live_API-TadbeerAI-0F172A?style=for-the-badge&logo=vercel&logoColor=34D399" alt="TadbeerAI Live Backend" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
   <img src="./assets/stats-card.svg" width="100%" alt="Engineering Focus and Background" />
 </div>
 
 <br />
 
-## ⚡ Engineering Philosophy
+## 👋 About Me
 
-I am a **Mobile Application Engineer** and **Computer Systems Engineering student at Mehran University of Engineering & Technology (MUET)**. My primary discipline centers on engineering robust, offline-first mobile applications in **Flutter & Dart**, backed by strict **Clean Architecture**, deterministic state management, and smooth 60fps responsive interfaces.
+I'm **Muhammad Hashim**, a **Mobile Application Engineer** and final-year **BE Computer Systems Engineering** student at **Mehran University of Engineering & Technology (MUET)**, focused on shipping clean, offline-first mobile apps and practical AI-powered systems.
 
-Beyond native client engineering, I design and integrate **applied machine learning pipelines** and **multi-agent decision systems**—bridging practical client UI with intelligent backend systems (such as real-time simulation engines and autonomous financial decision architectures).
+- 📱 **Mobile Craft:** Production **Flutter & Dart** apps built with **Clean Architecture**, **BLoC / Provider**, **Hive / SQLite**, and responsive 60fps UI.
+- 🤖 **Applied AI & Systems:** Multi-agent decision architectures, ML-driven simulations (**Scikit-Learn**, **Pygame**), and LLM-backed web & mobile apps.
+- 💼 **Industry Experience:** **2× Engineering Intern** (**ITSOLERA Pvt Ltd**, **Dexter Digitech**) delivering real client-facing mobile software.
+- 🎯 **Open To:** Flutter / Mobile Engineering internships, junior developer roles, and applied AI collaborations.
 
 ---
 
-## 🚀 Flagship Systems & Repositories
+## ⭐ Flagship Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/hashim013/TadbeerAI-AISeehko2026-Hackathon">TadbeerAI</a></h3>
-      <p><strong>Autonomous 7-Agent Economic Decision Engine</strong></p>
-      <p>A multi-agent intelligence platform built for volatile macroeconomic environments. Orchestrates 7 specialized agents to ingest live economic news, simulate business risk, and formulate actionable tactical countermeasures.</p>
+      <p><code>AI · MULTI-AGENT · MOBILE</code></p>
+      <h3>🤖 <a href="https://github.com/hashim013/TadbeerAI-Alibaba-Cloud-AI-Hackathon-Pakistan-2026">TadbeerAI</a></h3>
+      <p><strong>Financial AI Companion &amp; Economic Intelligence</strong></p>
+      <p>Built for the Alibaba Cloud AI Hackathon Pakistan 2026. Orchestrates a 7-agent decision system delivering personalized financial insights, essential price tracking, and interactive What-If simulations for Pakistan's economy.</p>
       <p>
-        <code>Flutter</code> · <code>Dart</code> · <code>Multi-Agent Architecture</code> · <code>Generative AI</code>
+        <code>Flutter</code> · <code>Dart</code> · <code>Multi-Agent AI</code> · <code>Vercel</code>
       </p>
       <p>
-        <a href="https://github.com/hashim013/TadbeerAI-AISeehko2026-Hackathon"><strong>View Repository →</strong></a>
+        <a href="https://github.com/hashim013/TadbeerAI-Alibaba-Cloud-AI-Hackathon-Pakistan-2026"><strong>Repository →</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://tadbeer-ai-backend-haddx.vercel.app"><strong>Live Backend ↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
+      <p><code>AI · EDTECH · WEB</code></p>
+      <h3>🎓 <a href="https://github.com/hashim013/EntryWalaAI">EntryWalaAI</a></h3>
+      <p><strong>AI Coach Assistant for Entry Test Preparation</strong></p>
+      <p>Live web-based AI study coach helping students prepare for university entry tests through guided practice, structured feedback, and intelligent coaching workflows.</p>
+      <p>
+        <code>JavaScript</code> · <code>AI Integration</code> · <code>Web App</code> · <code>Vercel</code>
+      </p>
+      <p>
+        <a href="https://github.com/hashim013/EntryWalaAI"><strong>Repository →</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://entry-wala-ai.vercel.app"><strong>Live Demo ↗</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>ML · SIMULATION · PYTHON</code></p>
       <h3>🚦 <a href="https://github.com/hashim013/AI-Powered-Smart-Traffic-Management-System-Simulation-Based">Smart Traffic AI</a></h3>
-      <p><strong>Hybrid ML &amp; Real-Time Sensing Simulation</strong></p>
-      <p>A closed-loop dynamic traffic signal controller combining macro-level predictive regression (Scikit-Learn Random Forest) with micro-level real-time vehicle queue sensing to eliminate urban gridlocks.</p>
+      <p><strong>Hybrid ML &amp; Real-Time Traffic Signal Controller</strong></p>
+      <p>Closed-loop urban traffic simulation combining a Scikit-Learn Random Forest Regressor with real-time Pygame sensor data to dynamically optimize green-light durations from weather and queue length.</p>
       <p>
-        <code>Python</code> · <code>Scikit-Learn</code> · <code>Pygame 2.6</code> · <code>NumPy &amp; Pandas</code>
+        <code>Python</code> · <code>Scikit-Learn</code> · <code>Pygame</code> · <code>Jupyter</code>
       </p>
       <p>
-        <a href="https://github.com/hashim013/AI-Powered-Smart-Traffic-Management-System-Simulation-Based"><strong>View Repository →</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚖️ DexCounsel Client Portal</h3>
-      <p><strong>Production Legal Case Progression Mobile Ecosystem</strong></p>
-      <p>Engineered for Dexter Digitech to streamline client-lawyer orchestration. Features real-time case progression timelines, secure encrypted document vault, direct messaging channels, and calendar alerts.</p>
-      <p>
-        <code>Flutter</code> · <code>Dart</code> · <code>Firebase</code> · <code>REST API</code> · <code>Clean Arch</code>
-      </p>
-      <p>
-        <em>Developed during Mobile App Internship at Dexter Digitech</em>
+        <a href="https://github.com/hashim013/AI-Powered-Smart-Traffic-Management-System-Simulation-Based"><strong>Repository →</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⏱️ <a href="https://github.com/hashim013/FocusPulse">FocusPulse</a></h3>
-      <p><strong>Minimalist Focus &amp; Productivity Engine</strong></p>
-      <p>A performance-tuned Pomodoro and deep-work utility crafted with high-spec Flutter UI principles. Features custom interval timers, distraction-free session telemetry, and zero-latency local caching.</p>
+      <p><code>FLUTTER · OFFLINE-FIRST · FINTECH</code></p>
+      <h3>💎 <a href="https://github.com/hashim013/Budgetly_2.0">Budgetly 2.0</a></h3>
+      <p><strong>Upgraded Personal Finance &amp; Analytics App</strong></p>
+      <p>Next-generation edition of Budgetly engineered with interactive <code>fl_chart</code> expenditure analytics, high-speed offline storage via Hive, and secure glassmorphic authentication.</p>
       <p>
-        <code>Flutter</code> · <code>Dart</code> · <code>State Management</code> · <code>Local Persistence</code>
+        <code>Flutter</code> · <code>Dart</code> · <code>fl_chart</code> · <code>Hive</code>
       </p>
       <p>
-        <a href="https://github.com/hashim013/FocusPulse"><strong>View Repository →</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/hashim013/budgetly">Budgetly</a></h3>
-      <p><strong>Personal Finance &amp; Expense Telemetry</strong></p>
-      <p>Financial management application with real-time expenditure charts, monthly budget caps, transaction classification, and instant offline ledger syncing.</p>
-      <p>
-        <code>Flutter</code> · <code>Dart</code> · <code>Interactive Visuals</code> · <code>Hive</code>
-      </p>
-      <p>
-        <a href="https://github.com/hashim013/budgetly"><strong>View Repository →</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✅ <a href="https://github.com/hashim013/smart-task-manager">Smart Task Manager</a></h3>
-      <p><strong>Categorized Task Architecture with Hive</strong></p>
-      <p>Task management system engineered around offline data persistence with Hive, multi-criteria filtering, priority queues, and clean state separation.</p>
-      <p>
-        <code>Flutter</code> · <code>Dart</code> · <code>Hive Local DB</code> · <code>Clean UI</code>
-      </p>
-      <p>
-        <a href="https://github.com/hashim013/smart-task-manager"><strong>View Repository →</strong></a>
+        <a href="https://github.com/hashim013/Budgetly_2.0"><strong>Repository →</strong></a>
       </p>
     </td>
   </tr>
 </table>
 
+> **🔒 Private Production Highlight — DexCounsel Client Portal (Dexter Digitech):** Client-lawyer mobile ecosystem featuring real-time case progression timelines, encrypted document vault, direct messaging, and calendar reminders. *Source repository is private.*
+
 ---
 
-## 🛠️ Architecture & Technical Stack
+## 📦 More Public Projects
 
-```
-                                  [ MOBILE APPLICATION LAYER ]
-                      Flutter (Dart) ── Material Design 3 ── Responsive UI
-                                              │
-                                 [ STATE & ARCHITECTURE ]
-                     BLoC Pattern ── Provider ── Clean Architecture ── SOLID
-                                              │
-                                [ PERSISTENCE & SERVICES ]
-                       Hive ── SQLite ── Firebase ── REST APIs ── HTTP
-                                              │
-                                 [ INTELLIGENCE & SYSTEMS ]
-                     Multi-Agent Architecture ── Scikit-Learn ── Pygame
-```
+| Project | Overview | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **⏱️ FocusPulse** | Minimalist Pomodoro & deep-work timer with session tracking and local caching *(ITSOLERA Project 3)* | `Flutter` `Dart` `Local DB` | [Repo →](https://github.com/hashim013/FocusPulse) |
+| **📊 Budgetly** | Personal expense tracker with budget caps, categorized entries, and offline ledger sync *(ITSOLERA Project 2)* | `Flutter` `Dart` `Hive` | [Repo →](https://github.com/hashim013/budgetly) |
+| **✅ Smart Task Manager** | Categorized task manager with offline persistence, priority queues, and filtering *(ITSOLERA Project 1)* | `Flutter` `Dart` `Hive` | [Repo →](https://github.com/hashim013/smart-task-manager) |
+| **🧠 Quizly** | Dark-themed mobile quiz app with persistent theme preferences and splash/quiz/result flow | `Flutter` `Dart` `Shared Prefs` | [Repo →](https://github.com/hashim013/Quizly-App) |
 
-### Domain Toolkit
+---
 
-| Discipline | Technologies & Frameworks |
+## 💼 Experience & Milestones
+
+| Organization | Role | Impact & Highlights | Timeline |
+| :--- | :--- | :--- | :---: |
+| **Alibaba × Alkhidmat Hackathon** | AI Engineer & Mobile Lead | Built **TadbeerAI**, a 7-agent economic decision platform pairing live macroeconomic intelligence with a Flutter mobile client. | `Aug 2026` |
+| **Dexter Digitech** | Mobile Application Intern | Delivered client-facing modules for **DexCounsel**: real-time messaging, case progression timeline, encrypted document vault, and calendar alerts. | `Jun 2026 – Aug 2026` |
+| **ITSOLERA Pvt Ltd** | Flutter Developer (Android) Intern | Shipped **Smart Task Manager**, **Budgetly**, and **FocusPulse** using Clean Architecture, modular state management, and offline local storage. | `Jan 2026 – Apr 2026` |
+
+---
+
+## 🛠️ Technical Stack
+
+| Layer | Technologies |
 | :--- | :--- |
-| **Mobile Core & UI** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Android SDK](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=flat-square&logo=materialdesign&logoColor=white) |
-| **Architecture & State** | ![BLoC](https://img.shields.io/badge/BLoC_Pattern-0f172a?style=flat-square&logo=flutter&logoColor=38bdf8) ![Provider](https://img.shields.io/badge/Provider-0f172a?style=flat-square&logo=flutter&logoColor=38bdf8) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-1e293b?style=flat-square) ![OOP & Design Patterns](https://img.shields.io/badge/OOP-1e293b?style=flat-square) |
-| **Data, Persistence & AI** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Hive](https://img.shields.io/badge/Hive_DB-0f172a?style=flat-square&logo=databricks&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
-| **Engineering Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+| **Mobile & UI** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=flat-square&logo=materialdesign&logoColor=white) |
+| **Architecture & State** | ![BLoC](https://img.shields.io/badge/BLoC_Pattern-0f172a?style=flat-square&logo=flutter&logoColor=38bdf8) ![Provider](https://img.shields.io/badge/Provider-0f172a?style=flat-square&logo=flutter&logoColor=38bdf8) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-1e293b?style=flat-square) ![OOP](https://img.shields.io/badge/OOP_%26_SOLID-1e293b?style=flat-square) |
+| **Data, Backend & AI** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Hive](https://img.shields.io/badge/Hive_DB-0f172a?style=flat-square&logo=databricks&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Tools & Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+
+```
+[ UI Layer ]        Flutter (Dart) · Material Design 3 · Responsive Layouts
+      │
+[ Architecture ]    BLoC · Provider · Clean Architecture · SOLID Principles
+      │
+[ Data & Services ] Hive · SQLite · Firebase · REST APIs · Vercel Deployments
+      │
+[ Applied AI ]      Multi-Agent Systems · Scikit-Learn · Real-Time Simulation
+```
 
 ---
 
-## 💼 Industry Experience & Milestones
-
-<table>
-  <thead>
-    <tr>
-      <th align="left">Organization</th>
-      <th align="left">Role</th>
-      <th align="left">Key Contributions</th>
-      <th align="right">Timeline</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>ITSOLERA Pvt Ltd</strong></td>
-      <td>Flutter Developer (Android) Intern</td>
-      <td>Architected modular mobile applications following clean architecture principles. Engineered <em>Smart Task Manager</em>, <em>Budgetly</em>, and <em>FocusPulse</em> with dynamic state machines and local database persistence.</td>
-      <td align="right"><code>Jan 2026 – Apr 2026</code></td>
-    </tr>
-    <tr>
-      <td><strong>Dexter Digitech</strong></td>
-      <td>Mobile Application Intern</td>
-      <td>Built client-facing modules for <em>DexCounsel</em>: real-time lawyer-client communication, dynamic case status timeline, encrypted legal document vault, and calendar reminders.</td>
-      <td align="right"><code>Jun 2026 – Aug 2026</code></td>
-    </tr>
-    <tr>
-      <td><strong>SoftGrid Solutions</strong></td>
-      <td>Mobile &amp; UI Engineering</td>
-      <td>Implemented interactive UI components, data visualization screens, and responsive cross-platform layout optimizations.</td>
-      <td align="right"><code>2026</code></td>
-    </tr>
-    <tr>
-      <td><strong>Alibaba x Alkhidmat Hackathon</strong></td>
-      <td>AI Engineer &amp; Mobile Lead</td>
-      <td>Engineered the <em>TadbeerAI</em> 7-agent decision platform, integrating macroeconomic telemetry with real-time Flutter interfaces.</td>
-      <td align="right"><code>Aug 2026</code></td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-## 📈 Engineering Activity & Telemetry
+## 📈 GitHub Activity & Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=hashim013&theme=dark&background=0b1324&stroke=1e293b&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideNums=e2e8f0&sideLabels=94a3b8&dates=64748b&border_radius=10" alt="GitHub Streak Stats" width="80%" />
+  <img src="./assets/activity-card.svg" width="100%" alt="Live GitHub Activity, Contribution Heatmap and Current Streak" />
+</div>
+
+<div align="center">
+  <sub>Automatically refreshed via GitHub Actions on every push and daily at 00:00 UTC.</sub>
 </div>
 
 ---
 
-## 📬 Connect & Collaborate
+## 📬 Let's Build Something Meaningful
 
 <div align="center">
-  <p>Interested in collaborating on mobile applications, clean architecture systems, or applied AI engineering?</p>
+  <p>Hiring for <strong>Flutter / Mobile Engineering</strong> or <strong>Applied AI</strong> roles? I'd love to connect.</p>
 
   <a href="https://www.linkedin.com/in/muhammad-hashim-611781263/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:muhammadhashimdev36@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/hashim013">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <sub>Handcrafted with intentional design · Built for performance, readability, and scale.</sub>
+  <sub>Designed for clarity, speed, and impact · © 2026 Muhammad Hashim</sub>
 </div>
